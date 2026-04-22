@@ -1,0 +1,25 @@
+# editors
+*.swp
+*~
+
+# build (Zephyr / nRF)
+build/
+build*/
+
+# binaries
+*.log
+*.bin
+*.hex
+*.elf
+
+# VS Code
+.vscode/
+
+# python cache
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+led_blink_final_nrf/
